@@ -1,0 +1,63 @@
+﻿severity,ruleId,pesan,url,bukti
+P0,BROKEN_PAGE,Halaman mengembalikan status 404,https://maxy.academy/hilang,"status 404 | ditautkan dari: https://maxy.academy/, https://maxy.academy/enterprise"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/enterprise,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/sektor/k-12,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/login,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/browse-courses,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,"<html lang=""en"">"
+P0,LANG_NOT_ID,Halaman ditandai bahasa Inggris (lang=en),https://maxy.academy/products/upskilling,"<html lang=""en"">"
+P0,TITLE_MISSING,Halaman tidak punya judul untuk Google,https://maxy.academy/enterprise,"<title> kosong atau tidak ada di HTML mentah. Jika judul diisi lewat JavaScript, cek juga di Search Console."
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/enterprise,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/sektor/k-12,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/login,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/browse-courses,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,"<link rel=""canonical""> tidak ditemukan"
+P1,CANONICAL_MISSING,"Tidak ada penanda alamat asli (canonical), berisiko dianggap halaman kembar",https://maxy.academy/products/upskilling,"<link rel=""canonical""> tidak ditemukan"
+P1,HOST_DUPLICATE,"Versi www dan tanpa www sama-sama terbuka tanpa redirect, sehingga Google bisa melihat dua situs kembar",https://maxy.academy/,https://maxy.academy/ → 200 | https://www.maxy.academy/ → 200
+P1,META_DESC_MISSING,Halaman tidak punya deskripsi untuk hasil pencarian,https://maxy.academy/enterprise,"<meta name=""description""> kosong atau tidak ada"
+P1,META_DESC_MISSING,Halaman tidak punya deskripsi untuk hasil pencarian,https://maxy.academy/login,"<meta name=""description""> kosong atau tidak ada"
+P1,META_DESC_MISSING,Halaman tidak punya deskripsi untuk hasil pencarian,https://maxy.academy/browse-courses,"<meta name=""description""> kosong atau tidak ada"
+P1,META_DESC_MISSING,Halaman tidak punya deskripsi untuk hasil pencarian,https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,"<meta name=""description""> kosong atau tidak ada"
+P1,META_DESC_MISSING,Halaman tidak punya deskripsi untuk hasil pencarian,https://maxy.academy/products/upskilling,"<meta name=""description""> kosong atau tidak ada"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/enterprise,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/sektor/k-12,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/login,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/browse-courses,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,"Tidak ada <script type=""application/ld+json"">"
+P1,NO_JSONLD,Tidak ada structured data (JSON-LD) untuk membantu Google memahami isi halaman,https://maxy.academy/products/upskilling,"Tidak ada <script type=""application/ld+json"">"
+P1,SITEMAP_JUNK,Sitemap memuat URL yang tidak layak (halaman login/akun),https://maxy.academy/login,https://maxy.academy/login
+P1,SITEMAP_JUNK,Sitemap memuat URL yang tidak layak (memuat query string),https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd
+P1,SITEMAP_MISSING_IMPORTANT,"Halaman ini bisa dibuka dari menu/link, tapi tidak ada di sitemap",https://maxy.academy/enterprise,"depth 1 | ditautkan dari: https://maxy.academy/, https://maxy.academy/enterprise"
+P1,SITEMAP_MISSING_IMPORTANT,"Halaman ini bisa dibuka dari menu/link, tapi tidak ada di sitemap",https://maxy.academy/sektor/k-12,"depth 1 | ditautkan dari: https://maxy.academy/, https://maxy.academy/enterprise"
+P1,SITEMAP_MISSING_IMPORTANT,"Halaman ini bisa dibuka dari menu/link, tapi tidak ada di sitemap",https://maxy.academy/sektor/university,"depth 1 | ditautkan dari: https://maxy.academy/, https://maxy.academy/enterprise"
+P1,SITEMAP_STALE,100% URL di sitemap punya tanggal update yang sama (2024-08-22),https://maxy.academy/sitemap.xml,"lastmod terbanyak: 2024-08-22 (6 dari 6), terbaru: 2024-08-22"
+P1,TITLE_DUPLICATE,Judul sama dengan 1 halaman lain,https://maxy.academy/,Home | Maxy Academy
+P1,TITLE_DUPLICATE,Judul sama dengan 1 halaman lain,https://maxy.academy/sektor/university,Home | Maxy Academy
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/enterprise,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/sektor/k-12,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/sektor/university,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/login,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/browse-courses,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,1 <img> tanpa atribut alt
+P2,IMG_NO_ALT,1 gambar tanpa teks alt,https://maxy.academy/products/upskilling,1 <img> tanpa atribut alt
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/enterprise,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/sektor/k-12,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/sektor/university,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/login,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/browse-courses,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,"Tidak ada: og:title, og:image"
+P2,NO_OG,Tampilan saat dibagikan ke media sosial/WhatsApp belum lengkap,https://maxy.academy/products/upskilling,"Tidak ada: og:title, og:image"
+P2,REDIRECT_CHAIN,Melewati 2 kali redirect sebelum sampai,https://maxy.academy/lama,https://maxy.academy/lama → https://maxy.academy/lama2 → https://maxy.academy/enterprise
+P2,THIN_CONTENT,Isi halaman hanya sekitar 20 kata,https://maxy.academy/login,wordCount = 20
+P2,THIN_CONTENT,Isi halaman hanya sekitar 50 kata,https://maxy.academy/browse-courses,wordCount = 50
+P2,TITLE_LENGTH,"Judul hanya 19 karakter, kurang menjelaskan isi halaman",https://maxy.academy/,Home | Maxy Academy
+P2,TITLE_LENGTH,"Judul hanya 19 karakter, kurang menjelaskan isi halaman",https://maxy.academy/sektor/university,Home | Maxy Academy
+P2,TITLE_LENGTH,"Judul hanya 5 karakter, kurang menjelaskan isi halaman",https://maxy.academy/login,Login
+P2,TITLE_LENGTH,"Judul hanya 29 karakter, kurang menjelaskan isi halaman",https://maxy.academy/browse-courses,Browse classes | Maxy Academy
+P2,TITLE_LENGTH,"Judul hanya 7 karakter, kurang menjelaskan isi halaman",https://maxy.academy/browse-courses/course/bootcamp/backend?payment_link=abcd,Backend
+P2,TITLE_LENGTH,"Judul hanya 25 karakter, kurang menjelaskan isi halaman",https://maxy.academy/products/upskilling,Upskilling | Maxy Academy

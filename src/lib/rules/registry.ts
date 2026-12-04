@@ -1,0 +1,32 @@
+import titleMissing from "./titleMissing";
+import titleLength from "./titleLength";
+import titleDuplicate from "./titleDuplicate";
+import metaDescMissing from "./metaDescMissing";
+import metaDescLength from "./metaDescLength";
+import canonicalMissing from "./canonicalMissing";
+import canonicalMismatch from "./canonicalMismatch";
+import h1Missing from "./h1Missing";
+import h1Multiple from "./h1Multiple";
+import langNotId from "./langNotId";
+import noindex from "./noindex";
+import noJsonld from "./noJsonld";
+import noOg from "./noOg";
+import imgNoAlt from "./imgNoAlt";
+import thinContent from "./thinContent";
+import deepPage from "./deepPage";
+import brokenPage from "./brokenPage";
+import redirectChain from "./redirectChain";
+import hostDuplicate from "./hostDuplicate";
+import sitemapMissing from "./sitemapMissing";
+import sitemapStale from "./sitemapStale";
+import sitemapJunk from "./sitemapJunk";
+import sitemapMissingImportant from "./sitemapMissingImportant";
+import sitemapHostMismatch from "./sitemapHostMismatch";
+import langContentMismatch from "./langContentMismatch";
+import titleBrandRepeated from "./titleBrandRepeated";
+import hreflangMissing from "./hreflangMissing";
+import queryDuplicate from "./queryDuplicate";
+import type { Rule } from "./types";
+
+/** Daftar semua aturan. Tambah aturan baru: buat file di folder ini lalu daftarkan di sini. */
+export const RULES: Rule[] = [titleMissing, titleLength, titleDuplicate, metaDescMissing, metaDescLength, canonicalMissing, canonicalMismatch, h1Missing, h1Multiple, langNotId, langContentMismatch, titleBrandRepeated, noindex, noJsonld, noOg, imgNoAlt, thinContent, deepPage, brokenPage, redirectChain, hostDuplicate, sitemapMissing, sitemapStale, sitemapJunk, sitemapMissingImportant, sitemapHostMismatch, hreflangMissing, queryDuplicate];
